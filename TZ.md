@@ -21,7 +21,7 @@
 
 5. Отображение событий на карте города пользователя. При нажатии на пин отображается краткая информация о событии, при нажатии на i переход в детализированную карточку события.
 
-<img width="544" alt="image" src="https://user-images.githubusercontent.com/30967616/158255695-66e88c94-e223-4ab8-be66-0c982ff67a9a.png">
+<img width="687" alt="image" src="https://user-images.githubusercontent.com/30967616/158259590-c457bbfe-bc6b-4273-a416-4b272bafcb2e.png">
 
 6. Список избранных событий.
 
